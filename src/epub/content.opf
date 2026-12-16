@@ -2,8 +2,8 @@
 <package xmlns="http://www.idpf.org/2007/opf" dir="ltr" prefix="rdf: http://www.w3.org/1999/02/22-rdf-syntax-ns#" unique-identifier="uid" version="3.0" xml:lang="en-US">
 	<metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
 		<dc:identifier id="uid">https://standardebooks.org/ebooks/sabine-baring-gould/mehalah</dc:identifier>
-		<dc:date>1900-01-01T00:00:00Z</dc:date>
-		<meta property="dcterms:modified">1900-01-01T00:00:00Z</meta>
+		<dc:date>2026-12-16T16:32:20Z</dc:date>
+		<meta property="dcterms:modified">2026-12-16T16:32:20Z</meta>
 		<dc:rights>The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).</dc:rights>
 		<meta property="rdf:type">http://schema.org/Book</meta>
 		<dc:publisher id="publisher">Standard Ebooks</dc:publisher>
@@ -55,14 +55,14 @@
 		<meta property="schema:genre">Fiction</meta>
 		<meta property="schema:abstract">A young woman is forced into an unhappy marriage.</meta>
 		<dc:description>
-			&lt;p&gt;Mehalah Sharland, affectionately known as “Glory” by her suitors, is an impoverish young woman who lives by raising livestock on a small, rented farm, where she cares for her aged and sickly mother. She hopes to marry her betrothed, George De Witt, but their union is threatened by her new landlord, a cruel and cold man, who desires Mehalah for himself.&lt;/p&gt;
+			&lt;p&gt;Mehalah Sharland, affectionately known as “Glory” by her suitors, is an impoverished young woman who makes a living by raising livestock on a small farm she and her family rent on the east coast of Essex. There she also cares for her aged and sickly mother. She hopes to marry her betrothed, George De Witt, but their union is threatened by her new landlord, a cruel and cold man, who desires Mehalah for himself.&lt;/p&gt;
 			&lt;p&gt;After her betrothed goes missing and her house burns down, Mehalah finds herself forced to rely on the protection of her landlord, who takes this opportunity to finally bind himself to the woman he desires.&lt;/p&gt;
 		</dc:description>
 		<dc:language>en-GB</dc:language>
 		<dc:source>https://www.gutenberg.org/ebooks/54404</dc:source>
 		<dc:source>https://archive.org/details/mehalahstoryofsa00baririch</dc:source>
-		<meta property="schema:wordCount">WORD_COUNT</meta>
-		<meta property="schema:educationalLevel">READING_EASE</meta>
+		<meta property="schema:wordCount">116070</meta>
+		<meta property="schema:educationalLevel">83.15</meta>
 		<meta id="vcs-repository" property="schema:workExample">schema:workExample</meta>
 		<meta property="rdf:type" refines="#vcs-repository">http://schema.org/SoftwareSourceCode</meta>
 		<link href="https://github.com/standardebooks/sabine-baring-gould_mehalah" refines="#vcs-repository" rel="schema:codeRepository"/>
@@ -89,6 +89,10 @@
 		<meta property="role" refines="#producer-1" scheme="marc:relators">mrk</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">pfr</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">tyg</meta>
+		<dc:contributor id="producer-2">Emma Sweeney</dc:contributor>
+		<meta property="file-as" refines="#producer-2">Sweeney, Emma</meta>
+		<link href="https://www.linkedin.com/in/emma-sweeney-554927190/" refines="#producer-2" rel="schema:url"/>
+		<meta property="role" refines="#producer-2" scheme="marc:relators">pfr</meta>
 	</metadata>
 	<manifest>
 		<item href="css/core.css" id="core.css" media-type="text/css"/>
