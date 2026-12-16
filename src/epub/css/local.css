@@ -3,6 +3,6 @@
 
 /* Inscription in chapter 4 */
 #chapter-4 blockquote{
+	font-variant: small-caps;
 	text-align: center;
-	text-transform: uppercase;
 }
